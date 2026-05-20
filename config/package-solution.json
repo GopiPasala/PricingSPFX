@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "pricing-spfx-client-side-solution",
+    "id": "5cf526f1-35fd-4aee-979a-6b2a6f6b0e3f",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.20.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "Pricing request SPFx form"
+      },
+      "longDescription": {
+        "default": "SPFx replacement for the legacy Pricing new, edit, and display forms."
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "pricing-spfx Feature",
+        "description": "The feature that activates elements of the pricing-spfx solution.",
+        "id": "b5bef718-b66c-4794-87c3-b40e6d71c2f1",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/pricing-spfx.sppkg"
+  }
+}

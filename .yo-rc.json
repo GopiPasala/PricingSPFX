@@ -1,0 +1,25 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "whichFolder": "subdir",
+    "solutionName": "PricingSPFX",
+    "environment": "spo",
+    "packageManager": "npm",
+    "componentType": "webpart",
+    "template": "none",
+    "componentName": "PricingRequestCrud",
+    "componentDescription": "Pricing Request CRUD web part",
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.0",
+    "sdksVersions": {
+      "@microsoft/microsoft-graph-client": "3.0.2",
+      "@microsoft/teams-js": "2.24.0"
+    },
+    "version": "1.20.0",
+    "libraryName": "pricing-spfx",
+    "libraryId": "5cf526f1-35fd-4aee-979a-6b2a6f6b0e3f",
+    "solutionShortDescription": "PricingSPFX description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false
+  }
+}

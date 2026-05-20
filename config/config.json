@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "pricing-request-crud-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/pricingRequestCrud/PricingRequestCrudWebPart.js",
+          "manifest": "./src/webparts/pricingRequestCrud/PricingRequestCrudWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "PricingRequestCrudWebPartStrings": "lib/webparts/pricingRequestCrud/loc/{locale}.js"
+  }
+}
